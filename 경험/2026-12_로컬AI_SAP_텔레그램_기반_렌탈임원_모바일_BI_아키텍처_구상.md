@@ -27,3 +27,14 @@
   - `doc.save()` 직전 `doc.subset_fonts()`와 `garbage=4, deflate=True`를 적용하여 `AES-256` 암호화를 유지하면서도 PDF 크기를 **`16.9MB` ➔ `151KB` (99.1% 경량화)**로 단축했다.
 - **PM ➔ 엔지니어 ➔ UI/UX 서브에이전트 3단 검수 체인 가동**:
   - `ui_ux_auditor` 감사를 통해 괄호 부연 설명 잔존, 우측에 치우친 인라인 결재·대사 조치 컬럼, `.panel-box` 내부 `.grid-container` 카드 중첩, 모바일 HTML의 인라인 `JSON.stringify` 따옴표 DOM 깨짐 위험을 사전 적발·교정하여 헌장 카테고리 III **5/5 ALL PASS**를 달성했다.
+
+---
+
+## 3. v3.0 확장 구축 및 체득 경험 (2026-12-14 02:16)
+
+1. **단일 원본(`charts.js` SSOT) 5종 오프라인 SVG 시각화 및 양방향 편차 부호 정밀화**:
+   - 외부 CDN 차트 라이브러리 없이 내근 웹·모바일 PWA(`/mobile`)·오프라인 단일 HTML 리포트 3개 채널이 동일한 `charts.js`(불릿·100% 누적·손익 워터폴·그룹 비교·0점 양방향 편차)를 공유하도록 구축했으며, UI/UX 감사를 통해 수량 단위 양수 편차의 이중 `+` 부호(`++3대`) 버그와 `360px` 소형 뷰포트 헤더 오버플로우를 출시 전 완전 교정했다.
+2. **텔레그램 세션 PIN 상태머신 구현 (페어링 OTP는 발상 기록만 보존)**:
+   - 미인증 시 경영 데이터 `0바이트` 차단, `/pin` 메시지 즉시 삭제(`deleteMessage`), 30분 유휴 잠금, 5회 연속 오류 시 영구 잠금 및 내근 대시보드 전용 잠금 해제 체인을 SQLite 영속 테이블(`telegram_pin_sessions`)로 완결했다.
+3. **전용 모바일 PWA(`/mobile`) + 암호화 데이터팩 + 2단 오프라인 한국어 TTS 완결**:
+   - 홈화면 독립 설치(`manifest.json` + `Service Worker` 오프라인 캐싱)와 외부 수신 `AES-256-GCM` 데이터팩(`.json`/`.html`) 오프라인 복호화 적재를 결합하고, 온디바이스 `Web Speech API`와 로컬 PC Windows `SAPI.SpVoice`(`pythoncom.CoInitialize` 스레드 안전 적용) `.wav` 합성을 통해 클라우드 전송 없는 음성 브리핑을 구현했다.
