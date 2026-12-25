@@ -13,6 +13,7 @@
 | **Kiyuen_Lift** | 리프트 견적/렌탈 계약 관리 | **Supabase (PostgreSQL)** | Free Tier (무료) | 🟢 활성 (Slot 2/2) |
 | **UBUS_contract** | UBUS ERP 계약서 PDF OCR & RPA | **Neon (PostgreSQL)** | Free Plan (무료) | 🟢 활성 (1/100) |
 | **Universal_RPA** | 범용 RPA 스크립트 IDE & 녹화기 | **Neon (PostgreSQL)** | Free Plan (무료) | 🟢 활성 (2/100) |
+| **업앤컴퍼니_PR** | 웹·온프레미스 AI 기반 PR 미디어 인텔리전스 | **Neon (PostgreSQL `pr_intel` 스키마 + `pgvector`)** | Free Plan (무료) | 🟢 활성 (`neondb` 내 격리 스키마) |
 | **전사 공통 자원** | 클라우드 원본 파일, 배포판 보관 | **Cloudflare R2 (`drcf`)** | Free Tier (무료) | 🟢 상시 운용 |
 
 ---
